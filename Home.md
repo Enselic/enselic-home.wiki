@@ -10,7 +10,7 @@ sed 's/.*\([0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\}\)\([ T]\)\([0-9]\{2\}:[0-9]\{2\}:[0-
 
 Run same test over and over to test stability:
 ```
-% while true ; date ; do
+while true ; date ; do
     ./gradlew connectedDebugAndroidTest  '-Pandroid.testInstrumentationRunnerArguments.class=com.readly.client.IssueReaderUiAutomatorTest#read_next_dialog_sanity_check'
     cp -a Readly/build/reports ~/Desktop/reports-$(now)
     sleep 10
